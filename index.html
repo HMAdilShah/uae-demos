@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAE Demo Websites | Zephyr Solutions — H. M. Adil Hussain</title>
+<meta name="description" content="Starter website concepts built by Zephyr Solutions for local Dubai businesses, ready to customize with real photos and a custom domain.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Raleway:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#000;--card:#181818;--card2:#121212;--lime:#E1FF19;--text:#fff;--muted:#a3a3a3;--line:#262626}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:Poppins,system-ui,sans-serif;line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1160px,92%);margin:0 auto}
+  header{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:12px}
+  .brand{font-family:Raleway,sans-serif;font-weight:800;font-size:1.15rem;letter-spacing:.3px}
+  .brand span{color:var(--lime)}
+  .nav-links{display:flex;gap:10px;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font-weight:600;font-size:.92rem;border:1px solid transparent;transition:.2s}
+  .btn-lime{background:var(--lime);color:#000}
+  .btn-lime:hover{filter:brightness(1.08);transform:translateY(-1px)}
+  .btn-ghost{border-color:#333;color:#fff}
+  .btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
+  .hero{padding:84px 0 56px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:-40% -10% auto auto;width:520px;height:520px;background:radial-gradient(circle,rgba(225,255,25,.16),transparent 65%);pointer-events:none}
+  .eyebrow{display:inline-block;border:1px solid #2e2e2e;background:var(--card2);color:var(--lime);padding:6px 14px;border-radius:999px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:22px}
+  h1{font-family:Raleway,sans-serif;font-weight:800;font-size:clamp(2.1rem,5.2vw,3.9rem);line-height:1.08;max-width:860px}
+  h1 em{font-style:normal;color:var(--lime)}
+  .hero p{color:var(--muted);max-width:680px;margin:22px 0 30px;font-size:1.05rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px}
+  .stat{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+  .stat b{display:block;font-family:Raleway,sans-serif;font-size:1.6rem;color:var(--lime)}
+  .stat span{color:var(--muted);font-size:.88rem}
+  section.demos{padding:30px 0 70px}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:26px;flex-wrap:wrap}
+  h2{font-family:Raleway,sans-serif;font-weight:700;font-size:clamp(1.6rem,3vw,2.2rem)}
+  .sec-head p{color:var(--muted);font-size:.95rem}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+  .card:hover{transform:translateY(-4px);border-color:#3a3a3a}
+  .thumb{height:190px;position:relative;display:flex;align-items:flex-end;padding:18px;overflow:hidden}
+  .thumb .mono{position:absolute;right:-10px;top:-26px;font-family:Raleway,sans-serif;font-weight:800;font-size:8.5rem;opacity:.16;line-height:1}
+  .thumb .t-name{font-family:Raleway,sans-serif;font-weight:800;font-size:1.35rem;position:relative}
+  .t1{background:linear-gradient(135deg,#1b1b1b,#0b0b0b 60%,#2a2416);color:#d4af5a}
+  .t1::after{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(90deg,#b3262e 0 22px,#f4efe6 22px 44px,#1f3f73 44px 66px,#f4efe6 66px 88px)}
+  .t2{background:linear-gradient(135deg,#3a1230,#1d0a1a 70%,#5a2148);color:#f3c6d3}
+  .t3{background:linear-gradient(135deg,#0f3b32,#08241f 70%,#1d5a4b);color:#e8d9b5}
+  .body{padding:20px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .tag{font-size:.74rem;border:1px solid #333;border-radius:999px;padding:4px 10px;color:#d4d4d4}
+  .tag.lime{border-color:rgba(225,255,25,.4);color:var(--lime)}
+  .card h3{font-family:Raleway,sans-serif;font-size:1.2rem}
+  .meta{color:var(--muted);font-size:.9rem}
+  .body .btn{margin-top:auto;justify-content:center}
+  .offer{background:var(--card2);border:1px solid var(--line);border-radius:24px;padding:36px;display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;margin-bottom:70px}
+  .offer ul{list-style:none;display:grid;gap:10px;margin-top:16px;color:#d4d4d4}
+  .offer li::before{content:"✦";color:var(--lime);margin-right:10px}
+  .offer-cta{display:flex;flex-direction:column;gap:12px}
+  footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.86rem}
+  .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a:hover{color:var(--lime)}
+  @media (max-width:900px){.grid{grid-template-columns:1fr 1fr}.offer{grid-template-columns:1fr}}
+  @media (max-width:620px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.nav .btn-ghost{display:none}.hero{padding:56px 0 40px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="https://zephyrsols.co.uk/">Zephyr<span>Sols</span> · Demo Studio</a>
+    <div class="nav-links">
+      <a class="btn btn-ghost" href="https://zephyrsols.co.uk/" target="_blank" rel="noopener">zephyrsols.co.uk</a>
+      <a class="btn btn-lime" href="https://wa.me/923204878519" target="_blank" rel="noopener">WhatsApp Adil</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">UAE Starter Website Concepts · Batch 26 Dec 2026</span>
+      <h1>Free demo websites for <em>Dubai businesses</em> that deserve to be found online.</h1>
+      <p>Prepared by H. M. Adil Hussain, Zephyr Solutions. Each concept below is built from the business's public listing details, with click-to-WhatsApp booking, services, location and directions, and is ready to customize with real photos, prices and a custom domain.</p>
+      <div class="hero-cta">
+        <a class="btn btn-lime" href="#demos">View the demo sites</a>
+        <a class="btn btn-ghost" href="https://wa.me/923204878519?text=Hi%20Adil%2C%20I%20saw%20your%20UAE%20demo%20websites%20and%20would%20like%20one%20for%20my%20business." target="_blank" rel="noopener">Get a demo for your business</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>3</b><span>Dubai demo sites in this batch</span></div>
+        <div class="stat"><b>Mobile-first</b><span>Fast static pages, WhatsApp booking built in</span></div>
+        <div class="stat"><b>Starter pricing</b><span>Launch support at minimal-profit rates</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="demos" id="demos">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Demo showcase</h2>
+        <p>Concept demos · not affiliated with the businesses shown</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb t1"><span class="mono">A</span><span class="t-name">Alzaybiq<br>Gents Salon</span></div>
+          <div class="body">
+            <div class="tags"><span class="tag lime">Barbershop</span><span class="tag">Hor Al Anz East, Deira</span></div>
+            <h3>Alzaybiq Gents Salon</h3>
+            <p class="meta">Classic barbershop look in charcoal and brass, with haircut, beard and shave services and WhatsApp booking.</p>
+            <a class="btn btn-lime" href="./alzaybiq-gents-salon/">Open live demo →</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb t2"><span class="mono">G</span><span class="t-name">Golden Jewel<br>Ladies Salon</span></div>
+          <div class="body">
+            <div class="tags"><span class="tag lime">Ladies Beauty Salon</span><span class="tag">Al Bada'a, Jumeirah</span></div>
+            <h3>Golden Jewel Ladies Salon</h3>
+            <p class="meta">Soft plum and rose-gold design for hair, nails, make-up and skin care, with a WhatsApp appointment form.</p>
+            <a class="btn btn-lime" href="./golden-jewel-ladies-salon/">Open live demo →</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb t3"><span class="mono">N</span><span class="t-name">Nashwan<br>Tailoring</span></div>
+          <div class="body">
+            <div class="tags"><span class="tag lime">Ladies Tailoring &amp; Embroidery</span><span class="tag">Al Safa 1, Jumeirah</span></div>
+            <h3>Nashwan Tailoring &amp; Embroidery</h3>
+            <p class="meta">Editorial emerald and ivory layout for custom dresses, embroidery and alterations, with WhatsApp fitting requests.</p>
+            <a class="btn btn-lime" href="./nashwan-tailoring/">Open live demo →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="offer">
+      <div>
+        <h2>What each starter website includes</h2>
+        <ul>
+          <li>Mobile-first design matched to the business and its neighbourhood</li>
+          <li>Click-to-WhatsApp booking and inquiry forms</li>
+          <li>Services, opening hours, Google Maps directions</li>
+          <li>Google Business Profile and Instagram bio setup support</li>
+          <li>Custom domain connection and launch on request</li>
+        </ul>
+      </div>
+      <div class="offer-cta">
+        <a class="btn btn-lime" href="https://wa.me/923204878519" target="_blank" rel="noopener">Chat on WhatsApp: +92 320 4878519</a>
+        <a class="btn btn-ghost" href="https://zephyrsols.co.uk/" target="_blank" rel="noopener">Visit zephyrsols.co.uk</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Zephyr Solutions · H. M. Adil Hussain</span>
+    <span>Concept demos prepared for portfolio and outreach. Business names and details belong to their respective owners.</span>
+  </div>
+</footer>
+</body>
+</html>
