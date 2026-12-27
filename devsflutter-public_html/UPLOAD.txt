@@ -17,4 +17,6 @@ Devs Flutter website — upload instructions
 4. Keep the folder structure. Do not upload this folder itself as a nested directory unless you want the site to live in a subfolder.
 5. Visit https://devsflutter.com/ after DNS and SSL are active.
 
+If Hostinger shows HTTP ERROR 500, delete the old .htaccess in public_html and upload this new .htaccess. The previous file used a server setting Hostinger does not allow.
+
 This site is the Flutter studio of ZephyrSols. Parent website: https://zephyrsols.co.uk/
