@@ -103,7 +103,8 @@ footer{padding:56px 0 0;border-top:1px solid #1c1c1c}
   .hero-cta{padding-right:118px}
   .hero{padding-bottom:96px}
   .cards > *,.why > *,.stats > *,.portfolio > *,.split > *{min-width:0}
-  .stat,.card,.why article,.work .body,.cta-band,.contact-item,.lead,.note,.page-hero p,.split p,main h2,.sec-head p{padding-right:118px}
+  .stat,.card,.why article,.work .body,.cta-band,.contact-item,.lead,.note,.page-hero p,main h2,.sec-head p{padding-right:118px}
+  .card p,.card li,.why article p,.stat span,.work .body p{padding-right:0}
   .float{right:12px;bottom:12px;padding:11px 14px;font-size:.9rem}
   footer{padding-bottom:88px}
   .copy{padding:14px 118px 28px 16px}
