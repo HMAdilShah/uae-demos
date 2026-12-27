@@ -1,0 +1,20 @@
+Devs Flutter website — upload instructions
+
+1. Open your hosting File Manager or FTP.
+2. Open the public_html folder for devsflutter.com.
+3. Upload every file and folder from this package into public_html:
+   - index.html
+   - services.html
+   - portfolio.html
+   - about.html
+   - contact.html
+   - css/
+   - js/
+   - assets/
+   - .htaccess
+   - robots.txt
+   - sitemap.xml
+4. Keep the folder structure. Do not upload this folder itself as a nested directory unless you want the site to live in a subfolder.
+5. Visit https://devsflutter.com/ after DNS and SSL are active.
+
+This site is the Flutter studio of ZephyrSols. Parent website: https://zephyrsols.co.uk/
